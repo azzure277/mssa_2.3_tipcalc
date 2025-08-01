@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "mssa_2.3_tipcalc": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
